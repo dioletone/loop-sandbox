@@ -1,1 +1,2 @@
 8f078468ebf87765d380195763c23283e78f203454c6872c08aace6e39643673  tests/acceptance/test_slugify_accept.py
+1c20ccc052f4f34965f07876c03ff21d4936984b2f214dbaed28b2da9644ed3a  tests/acceptance/test_truncate_words_accept.py
