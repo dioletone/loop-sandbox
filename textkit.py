@@ -4,7 +4,7 @@ import re
 
 def slugify(s):
     """'Hello, World!' -> 'hello-world'"""
-    return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
 def truncate_words(s, n):
