@@ -1,0 +1,1 @@
+{"test_cmd": "python3 -m unittest discover -s tests -t . -v", "acceptance_dir": "tests/acceptance"}

@@ -1,0 +1,1 @@
+8f078468ebf87765d380195763c23283e78f203454c6872c08aace6e39643673  tests/acceptance/test_slugify_accept.py
